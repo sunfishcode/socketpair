@@ -1,6 +1,6 @@
 [package]
 name = "socketpair"
-version = "0.19.9"
+version = "0.19.10"
 description = "Cross-platform socketpair functionality"
 authors = ["Dan Gohman <dev@sunfishcode.online>"]
 edition = "2021"
