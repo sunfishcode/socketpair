@@ -24,7 +24,7 @@ rustix = { version = "1.0.0", features = ["net"] }
 uuid = { version = "1.0.0", features = ["v4"] }
 
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.59.0"
+version = ">=0.59, <0.102"
 features = [
     "Win32_Foundation",
     "Win32_Networking_WinSock",
